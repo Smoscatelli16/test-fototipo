@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Test de Fototipo | Evaluación Previa de Depilación Láser</title>
+  <meta name="description" content="Completá tu evaluación de fototipo en menos de 1 minuto antes de tu sesión de depilación láser." />
+  <meta property="og:title" content="Test de Fototipo | Evaluación Previa" />
+  <meta property="og:description" content="Completá este breve cuestionario de 7 preguntas antes de tu turno para calibrar tu sesión de forma segura y personalizada." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF8F5" />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial) & Plus Jakarta Sans (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F5',
+            silk: '#F2EDE4',
+            borderSoft: '#D6CEC2',
+            obsidian: '#0A0A0A',
+            slateWarm: '#262626',
+            champagne: '#C2A378',
+            champagneDark: '#6B4F1F',
+            champagneTint: '#F4ECE2',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 20px 50px -20px rgba(28, 25, 23, 0.08), 0 4px 16px -4px rgba(176, 141, 99, 0.06)',
+            card: '0 4px 20px -6px rgba(28, 25, 23, 0.04)',
+            cardActive: '0 10px 28px -8px rgba(176, 141, 99, 0.22)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base & Smoothness */
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #FAF8F5;
+      color: #0A0A0A;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* Ambient Warm Radial Glows */
+    .ambient-bg {
+      background-color: #FAF8F5;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(176, 141, 99, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 88% 92%, rgba(214, 189, 158, 0.14) 0%, transparent 50%);
+    }
+
+    /* Custom 100dvh container for mobile-first perfection */
+    .app-shell {
+      min-height: 100dvh;
+    }
+
+    /* Step transitions */
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-step {
+      animation: fadeSlideIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Gentle shake for empty name validation */
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .animate-shake {
+      animation: gentleShake 0.38s ease-in-out;
+    }
+
+    /* Option card tactile press */
+    .option-card {
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.2s ease,
+                  background-color 0.2s ease,
+                  box-shadow 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .option-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Swatch subtle inner ring */
+    .swatch-ring {
+      box-shadow: inset 0 0 0 1px rgba(28, 25, 23, 0.12), 0 2px 6px rgba(28, 25, 23, 0.08);
+    }
+
+    /* Hide scrollbar cleanly */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="ambient-bg selection:bg-champagneTint selection:text-obsidian">
+
+  <!-- Outer Desktop Wrapper: Centers a mobile-proportioned luxury frame on larger screens -->
+  <div class="min-h-[100dvh] w-full flex items-center justify-center sm:py-6 sm:px-4">
+    
+    <!-- Main App Container -->
+    <main id="app-container" class="app-shell sm:min-h-[760px] sm:max-h-[880px] w-full max-w-[460px] bg-alabaster sm:bg-white/90 sm:backdrop-blur-md sm:rounded-[32px] sm:border sm:border-borderSoft sm:shadow-luxury relative flex flex-col overflow-hidden">
+
+      <!-- ========================================================= -->
+      <!-- VIEW 1: WELCOME SCREEN                                    -->
+      <!-- ========================================================= -->
+      <section id="view-welcome" class="flex-1 flex flex-col justify-between px-6 pt-6 pb-8 sm:px-8 sm:pt-8 animate-step">
+        
+        <!-- Top Bar: Studio label -->
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold tracking-[0.2em] uppercase text-champagneDark">
+            EVALUACIÓN PREVIA · DEPILACIÓN LÁSER
+          </span>
+        </div>
+
+        <!-- Center Editorial Hero -->
+        <div class="my-auto py-8 flex flex-col items-start">
+          <!-- Minimalist Sunburst / Laser Sparkle Emblem -->
+          <div class="w-14 h-14 rounded-2xl bg-champagneTint border border-champagneDark/30 flex items-center justify-center mb-7 shadow-card">
+            <svg class="w-7 h-7 text-champagneDark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" d="M16 3.5V8M16 24V28.5M3.5 16H8M24 16H28.5M7.16 7.16L10.34 10.34M21.66 21.66L24.84 24.84M24.84 7.16L21.66 10.34M10.34 21.66L7.16 24.84" />
+              <circle cx="16" cy="16" r="4.5" />
+            </svg>
+          </div>
+
+          <h1 class="font-serif text-[44px] leading-[1.06] font-semibold text-obsidian tracking-[-0.01em] mb-4">
+            Test de <span class="italic font-semibold text-champagneDark">Fototipo</span>
+          </h1>
+
+          <p class="text-[15px] leading-[1.65] font-medium text-slateWarm mb-9 max-w-[360px]">
+            Completá este breve cuestionario de 7 preguntas para que podamos calibrar el equipo con total precisión y seguridad para tu piel.
+          </p>
+
+          <!-- Name Input Field -->
+          <div class="w-full" id="name-input-wrapper">
+            <label for="client-name" class="block text-[11px] font-bold tracking-[0.16em] uppercase text-obsidian mb-2.5">
+              Tu nombre y apellido
+            </label>
+            <input
+              id="client-name"
+              type="text"
+              autocomplete="name"
+              placeholder="Ej. María González"
+              class="w-full h-14 px-4 rounded-2xl bg-white border border-borderSoft text-[16px] font-medium text-obsidian placeholder:text-[#525252] focus:outline-none focus:border-obsidian focus:ring-2 focus:ring-obsidian/10 transition-all shadow-card"
+            />
+            <p id="name-error" class="text-[13px] font-semibold text-champagneDark mt-2 hidden">
+              Por favor, ingresá tu nombre para comenzar.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Action Area -->
+        <div class="pt-4">
+          <button
+            id="btn-start"
+            type="button"
+            class="w-full h-14 rounded-2xl bg-obsidian text-white font-semibold text-[15px] tracking-[0.02em] flex items-center justify-center gap-2.5 shadow-luxury hover:bg-obsidian/90 active:scale-[0.99] transition-all"
+          >
+            <span>Comenzar evaluación</span>
+            <svg class="w-4 h-4 text-champagne" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </button>
+
+          <div class="mt-4 flex items-center justify-center gap-2 text-[12.5px] font-medium text-slateWarm">
+            <svg class="w-4 h-4 text-champagneDark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>Toma menos de 1 minuto · 7 preguntas</span>
+          </div>
+        </div>
+      </section>
+            <div class="flex items-center gap-1.5 font-sans text-[13px] tracking-[0.16em] font-bold text-slateWarm">
+              <span id="step-current" class="text-obsidian">01</span>
+              <span class="text-slateWarm">/</span>
+              <span>07</span>
+            </div>
+
+            <div class="w-10"></div> <!-- Balance spacer -->
+          </div>
+
+          <!-- Ultra-thin High-Contrast Bronze Progress Bar -->
+          <div class="w-full h-[4px] bg-borderSoft rounded-full overflow-hidden">
+            <div
+              id="progress-bar"
+              class="h-full bg-champagneDark rounded-full transition-all duration-500 ease-out"
+              style="width: 14.28%;"
+            ></div>
+          </div>
+        </header>
+
+        <!-- Scrollable Question & Options Body -->
+        <div id="question-content" class="flex-1 overflow-y-auto no-scrollbar px-6 pt-7 pb-6 sm:px-8">
+          <span id="question-category" class="inline-block text-[11px] font-bold tracking-[0.2em] uppercase text-champagneDark mb-2.5">
+            PIGMENTACIÓN CUTÁNEA
+          </span>
+          <h2 id="question-title" class="font-serif text-[30px] leading-[1.18] font-semibold text-obsidian mb-6">
+            ¿Cuál es el color natural de su piel cuando no está bronceada?
+          </h2>
+
+          <!-- Dynamic Options List -->
+          <div id="options-list" class="flex flex-col gap-3 pb-4">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+        <!-- Clean Bottom Action Footer -->
+        <footer class="px-6 py-4 sm:px-8 bg-alabaster/95 sm:bg-white/95 border-t border-borderSoft flex items-center justify-between gap-3">
+          <button
+            id="btn-prev-footer"
+            type="button"
+            class="h-12 px-4 rounded-xl text-[14px] font-semibold text-slateWarm hover:text-obsidian hover:bg-silk transition-colors"
+          >
+            Volver
+          </button>
+
+          <button
+            id="btn-next-footer"
+            type="button"
+            disabled
+            class="h-12 px-6 rounded-xl bg-obsidian text-white text-[14px] font-semibold flex items-center gap-2 disabled:opacity-30 disabled:pointer-events-none hover:bg-obsidian/90 active:scale-[0.98] transition-all"
+          >
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+              </svg>
+            </button>
+
+            <div class="flex items-center gap-1.5 font-sans text-[12px] tracking-[0.18em] font-semibold text-slateWarm">
+              <span id="step-current" class="text-obsidian">01</span>
+              <span class="text-borderSoft">/</span>
+              <span>07</span>
+            </div>
+
+            <div class="w-10"></div> <!-- Balance spacer -->
+          </div>
+
+          <!-- Ultra-thin Champagne Gold Progress Bar -->
+          <div class="w-full h-[3px] bg-borderSoft/70 rounded-full overflow-hidden">
+            <div
+              id="progress-bar"
+              class="h-full bg-champagne rounded-full transition-all duration-500 ease-out"
+              style="width: 14.28%;"
+            ></div>
+          </div>
+        </header>
+
+        <!-- Scrollable Question & Options Body -->
+        <div id="question-content" class="flex-1 overflow-y-auto no-scrollbar px-6 pt-7 pb-6 sm:px-8">
+          <span id="question-category" class="inline-block text-[10px] font-semibold tracking-[0.22em] uppercase text-champagne mb-2.5">
+            PIGMENTACIÓN CUTÁNEA
+          </span>
+          <h2 id="question-title" class="font-serif text-[30px] leading-[1.18] font-medium text-obsidian mb-6">
+            ¿Cuál es el color natural de su piel cuando no está bronceada?
+          </h2>
+
+          <!-- Dynamic Options List -->
+          <div id="options-list" class="flex flex-col gap-3 pb-4">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+        <!-- Clean Bottom Action Footer -->
+        <footer class="px-6 py-4 sm:px-8 bg-alabaster/95 sm:bg-white/95 border-t border-borderSoft/60 flex items-center justify-between gap-3">
+          <button
+            id="btn-prev-footer"
+            type="button"
+            class="h-12 px-4 rounded-xl text-[14px] font-medium text-slateWarm hover:text-obsidian hover:bg-silk transition-colors"
+          >
+            Volver
+          </button>
+
+          <button
+            id="btn-next-footer"
+            type="button"
+            disabled
+            class="h-12 px-6 rounded-xl bg-obsidian text-white text-[14px] font-medium flex items-center gap-2 disabled:opacity-30 disabled:pointer-events-none hover:bg-obsidian/90 active:scale-[0.98] transition-all"
+          >
+            <span id="btn-next-label">Siguiente</span>
+            <svg class="w-4 h-4 text-champagne" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </button>
+        </footer>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VIEW 3: RESULT & WHATSAPP SUBMISSION SCREEN               -->
+      <!-- ========================================================= -->
+      <section id="view-result" class="hidden flex-1 flex flex-col h-full overflow-y-auto no-scrollbar animate-step">
+        <div class="px-6 pt-8 pb-8 sm:px-8 flex-1 flex flex-col">
+          
+          <!-- Personalized Header -->
+          <div class="text-center mb-6">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-champagneTint border border-champagneDark/30 text-[11px] font-bold tracking-[0.16em] uppercase text-champagneDark mb-3">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+              <span>Evaluación completada</span>
+            </div>
+            <h2 id="result-greeting" class="font-serif text-[34px] leading-tight font-semibold text-obsidian">
+              ¡Gracias, María!
+            </h2>
+            <p class="text-[14px] font-medium text-slateWarm mt-1.5">
+              Este es el resultado de tu test para calibrar el láser.
+            </p>
+          </div>
+
+          <!-- Hero Score Card -->
+          <div class="bg-white rounded-[24px] border border-borderSoft p-6 shadow-card mb-5">
+            <div class="flex items-end justify-between border-b border-borderSoft pb-5 mb-5">
+              <div>
+                <span class="block text-[11px] font-bold tracking-[0.18em] uppercase text-slateWarm mb-1">
+                  Puntuación Total
+                </span>
+                <div class="flex items-baseline gap-1.5">
+                  <span id="result-score" class="font-serif text-[56px] leading-none font-bold text-obsidian">0</span>
+                  <span class="text-[14px] font-semibold text-slateWarm">/ 88 puntos</span>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <span class="block text-[11px] font-bold tracking-[0.18em] uppercase text-slateWarm mb-1.5">
+                  Fototipo Estimado
+                </span>
+                <span id="result-phototype-badge" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-obsidian text-white text-[13px] font-semibold tracking-[0.04em]">
+                  Fototipo III
+                </span>
+              </div>
+            </div>
+
+            <!-- 6-Segment Visual Fitzpatrick Scale Bar -->
+            <div>
+              <div class="grid grid-cols-6 gap-1.5 mb-2" id="phototype-scale-bar">
+                <!-- 6 segments rendered by JS -->
+              </div>
+              <div class="flex justify-between text-[11px] font-bold tracking-[0.12em] text-obsidian px-0.5">
+                <span>I</span>
+                <span>II</span>
+                <span>III</span>
+                <span>IV</span>
+                <span>V</span>
+                <span>VI</span>
+              </div>
+              <p id="result-phototype-desc" class="text-[13.5px] font-medium text-slateWarm leading-relaxed mt-3.5 bg-silk rounded-xl px-3.5 py-2.5 border border-borderSoft">
+                <!-- Description injected by JS -->
+              </p>
+            </div>
+          </div>
+
+          <!-- Expandable Accordion: Detail of Answers -->
+          <div class="bg-white rounded-2xl border border-borderSoft overflow-hidden shadow-card mb-6">
+            <button
+              id="btn-toggle-accordion"
+              type="button"
+              aria-expanded="false"
+              class="w-full px-5 py-4 flex items-center justify-between text-left hover:bg-silk/60 transition-colors"
+            >
+              <span class="text-[14px] font-semibold text-obsidian">
+                Ver detalle de mis respuestas
+              </span>
+              <svg id="accordion-chevron" class="w-4 h-4 text-champagneDark transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+
+            <div id="accordion-body" class="hidden border-t border-borderSoft px-5 py-3 divide-y divide-borderSoft/70">
+              <!-- Answers breakdown injected by JS -->
+            </div>
+          </div>
+
+          <!-- Primary CTA: Send via WhatsApp -->
+          <div class="mt-auto pt-2 flex flex-col gap-3">
+            <button
+              id="btn-whatsapp"
+              type="button"
+              class="w-full h-14 rounded-2xl bg-obsidian text-white font-semibold text-[15px] tracking-[0.01em] flex items-center justify-center gap-3 shadow-luxury hover:bg-obsidian/90 active:scale-[0.99] transition-all"
+            >
+              <span class="text-[13.5px] font-semibold text-obsidian">
+                Ver detalle de mis respuestas
+              </span>
+              <svg id="accordion-chevron" class="w-4 h-4 text-champagne transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+              </svg>
+            </button>
+
+            <div id="accordion-body" class="hidden border-t border-borderSoft/70 px-5 py-3 divide-y divide-borderSoft/50">
+              <!-- Answers breakdown injected by JS -->
+            </div>
+          </div>
+
+          <!-- Primary CTA: Send via WhatsApp -->
+          <div class="mt-auto pt-2 flex flex-col gap-3">
+            <button
+              id="btn-whatsapp"
+              type="button"
+              class="w-full h-14 rounded-2xl bg-obsidian text-white font-medium text-[15px] tracking-[0.01em] flex items-center justify-center gap-3 shadow-luxury hover:bg-obsidian/90 active:scale-[0.99] transition-all"
+            >
+              <!-- WhatsApp Crisp Icon in Champagne Gold -->
+              <svg class="w-5 h-5 text-champagne" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.011c0 1.765.461 3.488 1.337 5.008L2 22l5.107-1.339a9.963 9.963 0 004.924 1.298h.004c5.52 0 10.01-4.49 10.01-10.011 0-2.674-1.042-5.188-2.933-7.078A9.946 9.946 0 0012.031 2zm5.828 14.132c-.246.693-1.434 1.325-1.992 1.409-.51.076-1.174.108-1.894-.12-.437-.139-.998-.326-1.718-.637-3.025-1.307-5-4.354-5.151-4.555-.151-.201-1.23-1.637-1.23-3.123 0-1.486.778-2.216 1.055-2.518.277-.302.604-.377.805-.377.201 0 .402.002.578.011.186.009.435-.071.681.519.251.604.855 2.088.93 2.239.075.151.126.327.025.528-.101.201-.151.327-.302.503-.151.176-.317.393-.453.528-.151.151-.308.315-.132.617.176.302.782 1.291 1.68 2.091 1.154 1.029 2.128 1.348 2.43 1.499.302.151.478.126.654-.075.176-.201.755-.881.956-1.183.201-.302.402-.252.679-.151.277.101 1.761.831 2.063.982.302.151.503.226.578.352.075.126.075.73-.171 1.423z"/>
+              </svg>
+              <span>Enviar resultado por WhatsApp</span>
+            </button>
+
+            <!-- Secondary Discreet Actions -->
+            <div class="grid grid-cols-2 gap-2.5">
+              <button
+                id="btn-copy"
+                type="button"
+                class="h-11 rounded-xl bg-white border border-borderSoft text-[13px] font-semibold text-obsidian hover:bg-silk transition-colors flex items-center justify-center gap-1.5"
+              >
+                <svg class="w-4 h-4 text-champagneDark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+                </svg>
+                <span>Copiar resumen</span>
+              </button>
+
+              <button
+                id="btn-restart"
+                type="button"
+                class="h-11 rounded-xl bg-white border border-borderSoft text-[13px] font-semibold text-slateWarm hover:text-obsidian hover:bg-silk transition-colors flex items-center justify-center gap-1.5"
+              >
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+                <span>Volver a realizar el test</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- TOAST NOTIFICATION                                        -->
+      <!-- ========================================================= -->
+      <div
+        id="toast"
+        class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-obsidian text-white text-[13px] font-medium shadow-luxury flex items-center gap-2 opacity-0 translate-y-3 transition-all duration-300"
+      >
+        <svg class="w-4 h-4 text-champagne" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+        </svg>
+        <span id="toast-text">Resumen copiado</span>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- APPLICATION LOGIC                                         -->
+  <!-- ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================
+      // 1. EXACT 7 QUESTIONS & SCORING DATA (0 to 88 pts)
+      // =========================================================
+      const WHATSAPP_NUMBER = '5493754576970';
+
+      const QUESTIONS = [
+        {
+          id: 1,
+          shortLabel: 'Piel',
+          category: 'PIGMENTACIÓN CUTÁNEA',
+          title: '¿Cuál es el color natural de su piel cuando no está bronceada?',
+          options: [
+            { label: 'Rojiza, blanca', points: 0, swatch: '#FBE3D8' },
+            { label: 'Blanca-beige', points: 2, swatch: '#F3D5C1' },
+            { label: 'Beige', points: 4, swatch: '#E2B996' },
+            { label: 'Marrón clara', points: 8, swatch: '#C58E63' },
+            { label: 'Marrón', points: 12, swatch: '#8D5836' },
+            { label: 'Negra', points: 16, swatch: '#47281A' },
+          ],
+        },
+        {
+          id: 2,
+          shortLabel: 'Pelo',
+          category: 'CABELLO',
+          title: '¿De qué color natural es su pelo?',
+          options: [
+            { label: 'Pelirrojo, rubio claro', points: 0, swatch: 'linear-gradient(135deg, #C86D44, #E8C78E)' },
+            { label: 'Rubio, castaño claro', points: 2, swatch: 'linear-gradient(135deg, #D5B073, #A88454)' },
+            { label: 'Castaño', points: 4, swatch: '#7B583B' },
+            { label: 'Castaño oscuro', points: 8, swatch: '#4A3424' },
+            { label: 'Castaño oscuro-negro', points: 12, swatch: '#2B201A' },
+            { label: 'Negro', points: 16, swatch: '#141211' },
+          ],
+        },
+        {
+          id: 3,
+          shortLabel: 'Ojos',
+          category: 'OJOS',
+          title: '¿De qué color tiene los ojos?',
+          options: [
+            { label: 'Azul claro, verde claro, gris claro', points: 0, swatch: 'linear-gradient(135deg, #A3C6D9, #B8D2C0)' },
+            { label: 'Azules, verdes, grises', points: 2, swatch: 'linear-gradient(135deg, #5C8CA8, #6C9478)' },
+            { label: 'Grises, marrón claro', points: 4, swatch: 'linear-gradient(135deg, #8E9599, #A67F58)' },
+            { label: 'Marrones', points: 8, swatch: '#734A2B' },
+            { label: 'Marrón oscuro', points: 12, swatch: '#3F2616' },
+            { label: 'Negros', points: 16, swatch: '#1A1412' },
+          ],
+        },
+        {
+          id: 4,
+          shortLabel: 'Pecas',
+          category: 'PECAS',
+          title: '¿Cuántas pecas tiene de manera natural en el cuerpo cuando no está bronceado?',
+          options: [
+            { label: 'Muchas', points: 0 },
+            { label: 'Algunas', points: 4 },
+            { label: 'Unas cuantas', points: 6 },
+            { label: 'Ninguna', points: 8 },
+          ],
+        },
+        {
+          id: 5,
+          shortLabel: 'Herencia',
+          category: 'HERENCIA GENÉTICA',
+          title: '¿Qué categoría describe mejor su herencia genética?',
+          options: [
+            { label: 'Raza blanca de piel muy blanca', points: 0 },
+            { label: 'Raza blanca de piel clara', points: 2 },
+            { label: 'Raza blanca piel morena (Mediterráneo)', points: 4 },
+            { label: 'Oriente Medio, hindú, asiático, hispano-americano', points: 8 },
+            { label: 'Aborigen, africano, afroamericano', points: 12 },
+          ],
+        },
+        {
+          id: 6,
+          shortLabel: 'Quemadura solar',
+          category: 'SENSIBILIDAD SOLAR',
+          title: '¿Qué categoría describe mejor su potencial de quemadura después de exponerse al sol una hora en verano?',
+          options: [
+            { label: 'Siempre se quema y no se broncea nunca', points: 0 },
+            { label: 'Habitualmente se quema, pero puede broncearse ligeramente', points: 2 },
+            { label: 'Se quema ocasionalmente, pero se broncea moderadamente', points: 4 },
+            { label: 'Nunca se quema y se broncea con facilidad', points: 8 },
+            { label: 'Raramente se quema y se broncea profundamente', points: 10 },
+            { label: 'Nunca se quema', points: 12 },
+          ],
+        },
+        {
+          id: 7,
+          shortLabel: 'Bronceado',
+          category: 'BRONCEADO',
+          title: '¿Qué categoría describe mejor su potencial de bronceado?',
+          options: [
+            { label: 'Nunca se broncea', points: 0 },
+            { label: 'Se puede broncear ligeramente', points: 2 },
+            { label: 'Se puede broncear moderadamente', points: 4 },
+            { label: 'Se puede broncear profundamente', points: 8 },
+          ],
+        },
+      ];
+
+      // =========================================================
+      // 2. FITZPATRICK SCALE MAPPING (0 to 88 pts)
+      // =========================================================
+      const PHOTOTYPES = [
+        {
+          index: 1,
+          roman: 'I',
+          label: 'Fototipo I',
+          min: 0,
+          max: 12,
+          color: '#FBE3D8',
+          desc: 'Piel muy clara y extremadamente sensible al sol. Siempre se quema y nunca se broncea.',
+        },
+        {
+          index: 2,
+          roman: 'II',
+          label: 'Fototipo II',
+          min: 13,
+          max: 26,
+          color: '#F3D5C1',
+          desc: 'Piel clara y sensible. Se quema con facilidad y se broncea mínimamente.',
+        },
+        {
+          index: 3,
+          roman: 'III',
+          label: 'Fototipo III',
+          min: 27,
+          max: 42,
+          color: '#E2B996',
+          desc: 'Piel intermedia. Se quema ocasionalmente y adquiere un bronceado gradual y uniforme.',
+        },
+        {
+          index: 4,
+          roman: 'IV',
+          label: 'Fototipo IV',
+          min: 43,
+          max: 58,
+          color: '#C58E63',
+          desc: 'Piel morena clara. Raramente se quema y se broncea con mucha facilidad.',
+        },
+        {
+          index: 5,
+          roman: 'V',
+          label: 'Fototipo V',
+          min: 59,
+          max: 73,
+          color: '#8D5836',
+          desc: 'Piel morena oscura. Muy resistente al sol, rara vez se quema y se broncea profundamente.',
+        },
+        {
+          index: 6,
+          roman: 'VI',
+          label: 'Fototipo VI',
+          min: 74,
+          max: 88,
+          color: '#47281A',
+          desc: 'Piel muy oscura. Pigmentación profunda natural y máxima resistencia solar.',
+        },
+      ];
+
+      // =========================================================
+      // 3. STATE
+      // =========================================================
+      const state = {
+        clientName: '',
+        currentStep: 0, // 0 to 6
+        answers: new Array(QUESTIONS.length).fill(null), // stores selected option index
+        autoAdvanceTimer: null,
+      };
+
+      // =========================================================
+      // 4. DOM ELEMENTS
+      // =========================================================
+      const viewWelcome = document.getElementById('view-welcome');
+      const viewQuestions = document.getElementById('view-questions');
+      const viewResult = document.getElementById('view-result');
+
+      const inputClientName = document.getElementById('client-name');
+      const nameInputWrapper = document.getElementById('name-input-wrapper');
+      const nameError = document.getElementById('name-error');
+      const btnStart = document.getElementById('btn-start');
+
+      const btnBack = document.getElementById('btn-back');
+      const btnPrevFooter = document.getElementById('btn-prev-footer');
+      const btnNextFooter = document.getElementById('btn-next-footer');
+      const btnNextLabel = document.getElementById('btn-next-label');
+      const stepCurrent = document.getElementById('step-current');
+      const progressBar = document.getElementById('progress-bar');
+      const questionContent = document.getElementById('question-content');
+      const questionCategory = document.getElementById('question-category');
+      const questionTitle = document.getElementById('question-title');
+      const optionsList = document.getElementById('options-list');
+
+      const resultGreeting = document.getElementById('result-greeting');
+      const resultScore = document.getElementById('result-score');
+      const resultPhototypeBadge = document.getElementById('result-phototype-badge');
+      const phototypeScaleBar = document.getElementById('phototype-scale-bar');
+      const resultPhototypeDesc = document.getElementById('result-phototype-desc');
+      const btnToggleAccordion = document.getElementById('btn-toggle-accordion');
+      const accordionChevron = document.getElementById('accordion-chevron');
+      const accordionBody = document.getElementById('accordion-body');
+      const btnWhatsapp = document.getElementById('btn-whatsapp');
+      const btnCopy = document.getElementById('btn-copy');
+      const btnRestart = document.getElementById('btn-restart');
+
+      // Toast
+      const toastEl = document.getElementById('toast');
+      const toastText = document.getElementById('toast-text');
+      let toastTimeout = null;
+
+      // =========================================================
+      // 5. UI HELPERS
+      // =========================================================
+      function showToast(message) {
+        toastText.textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-3');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-3');
+        }, 2400);
+      }
+
+      function switchView(target) {
+        viewWelcome.classList.add('hidden');
+        viewQuestions.classList.add('hidden');
+        viewResult.classList.add('hidden');
+
+        target.classList.remove('hidden');
+        target.classList.remove('animate-step');
+        void target.offsetWidth; // Trigger reflow for smooth animation
+        target.classList.add('animate-step');
+      }
+
+      function getPhototype(totalPoints) {
+        return (
+          PHOTOTYPES.find((p) => totalPoints >= p.min && totalPoints <= p.max) ||
+          PHOTOTYPES[PHOTOTYPES.length - 1]
+        );
+      }
+
+      function calculateTotal() {
+        return state.answers.reduce((acc, optIndex, qIndex) => {
+          if (optIndex === null) return acc;
+          return acc + QUESTIONS[qIndex].options[optIndex].points;
+        }, 0);
+      }
+
+      // =========================================================
+      // 6. QUESTION RENDERER
+      // =========================================================
+      function renderQuestion() {
+        const q = QUESTIONS[state.currentStep];
+        const selectedOptIndex = state.answers[state.currentStep];
+
+        // Update header progress
+        stepCurrent.textContent = String(state.currentStep + 1).padStart(2, '0');
+        const percent = ((state.currentStep + 1) / QUESTIONS.length) * 100;
+        progressBar.style.width = `${percent}%`;
+
+        // Update texts with subtle transition
+        questionContent.classList.remove('animate-step');
+        void questionContent.offsetWidth;
+        questionContent.classList.add('animate-step');
+        questionContent.scrollTop = 0;
+
+        questionCategory.textContent = q.category;
+        questionTitle.textContent = q.title;
+
+        // Update footer buttons
+        btnNextLabel.textContent = state.currentStep === QUESTIONS.length - 1 ? 'Ver resultado' : 'Siguiente';
+        btnNextFooter.disabled = selectedOptIndex === null;
+
+        // Build tactile option cards
+        optionsList.innerHTML = '';
+        q.options.forEach((opt, idx) => {
+          const isSelected = selectedOptIndex === idx;
+
+          const card = document.createElement('button');
+          card.type = 'button';
+          card.className = `option-card w-full min-h-[60px] px-4 py-3.5 rounded-2xl border text-left flex items-center justify-between gap-3.5 ${
+            isSelected
+              ? 'bg-champagneTint border-champagneDark shadow-cardActive'
+              : 'bg-white border-borderSoft shadow-card hover:border-champagneDark/60'
+          }`;
+
+          // Left side: optional realistic color swatch + label
+          const leftWrap = document.createElement('div');
+          leftWrap.className = 'flex items-center gap-3.5 flex-1 min-w-0';
+
+          if (opt.swatch) {
+            const swatch = document.createElement('span');
+            swatch.className = 'w-7 h-7 rounded-full shrink-0 swatch-ring';
+            swatch.style.background = opt.swatch;
+            leftWrap.appendChild(swatch);
+          }
+
+          const labelEl = document.createElement('span');
+          labelEl.className = `text-[15.5px] leading-snug text-obsidian ${
+            isSelected ? 'font-bold' : 'font-medium'
+          }`;
+          labelEl.textContent = opt.label;
+          leftWrap.appendChild(labelEl);
+
+          // Right side: luxury radio circle with checkmark
+          const radio = document.createElement('span');
+          radio.className = `w-6 h-6 rounded-full shrink-0 flex items-center justify-center border transition-all ${
+            isSelected
+              ? 'bg-obsidian border-obsidian text-white'
+              : 'bg-alabaster border-borderSoft text-transparent'
+          }`;
+          radio.innerHTML = `
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.6">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
+          `;
+
+          card.appendChild(leftWrap);
+          card.appendChild(radio);
+
+          card.addEventListener('click', () => handleSelectOption(idx));
+          optionsList.appendChild(card);
+        });
+      }
+
+      function handleSelectOption(optIndex) {
+        clearTimeout(state.autoAdvanceTimer);
+        state.answers[state.currentStep] = optIndex;
+        renderQuestion();
+
+        // Smooth pleasant 320ms delay before auto-advancing
+        state.autoAdvanceTimer = setTimeout(() => {
+          goNext();
+        }, 320);
+      }
+
+      function goNext() {
+        clearTimeout(state.autoAdvanceTimer);
+        if (state.answers[state.currentStep] === null) return;
+
+        if (state.currentStep < QUESTIONS.length - 1) {
+          state.currentStep += 1;
+          renderQuestion();
+        } else {
+          renderResult();
+        }
+      }
+
+      function goBack() {
+        clearTimeout(state.autoAdvanceTimer);
+        if (state.currentStep > 0) {
+          state.currentStep -= 1;
+          renderQuestion();
+        } else {
+          switchView(viewWelcome);
+        }
+      }
+
+      // =========================================================
+      // 7. RESULT SCREEN & WHATSAPP FORMATTING
+      // =========================================================
+      function animateScoreCountUp(targetScore) {
+        const duration = 650;
+        const startTime = performance.now();
+
+        function tick(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          // Ease out cubic
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const currentVal = Math.round(eased * targetScore);
+          resultScore.textContent = currentVal;
+
+          if (progress < 1) {
+            requestAnimationFrame(tick);
+          } else {
+            resultScore.textContent = targetScore;
+          }
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      function renderResult() {
+        const total = calculateTotal();
+        const phototype = getPhototype(total);
+        const firstName = state.clientName.trim().split(/\s+/)[0] || state.clientName;
+
+        resultGreeting.textContent = `¡Gracias, ${firstName}!`;
+        resultPhototypeBadge.textContent = phototype.label;
+        resultPhototypeDesc.textContent = phototype.desc;
+
+        // Render 6-segment Fitzpatrick visual bar
+        phototypeScaleBar.innerHTML = '';
+        PHOTOTYPES.forEach((pt) => {
+          const isCurrent = pt.index === phototype.index;
+          const seg = document.createElement('div');
+          seg.className = `h-3 rounded-full transition-all duration-500 border border-obsidian/15 ${
+            isCurrent ? 'ring-2 ring-offset-2 ring-obsidian scale-y-110' : 'opacity-65'
+          }`;
+          seg.style.backgroundColor = pt.color;
+          phototypeScaleBar.appendChild(seg);
+        });
+
+        // Populate Accordion Breakdown
+        accordionBody.innerHTML = '';
+        QUESTIONS.forEach((q, idx) => {
+          const optIdx = state.answers[idx];
+          const opt = q.options[optIdx];
+          const row = document.createElement('div');
+          row.className = 'py-3 flex items-start justify-between gap-3';
+          row.innerHTML = `
+            <div class="min-w-0">
+              <span class="block text-[11px] font-bold uppercase tracking-[0.12em] text-slateWarm">
+                ${idx + 1}. ${q.shortLabel}
+              </span>
+              <span class="block text-[14px] font-semibold text-obsidian mt-0.5 leading-snug">
+                ${opt.label}
+              </span>
+            </div>
+            <span class="shrink-0 text-[12px] font-bold text-champagneDark bg-champagneTint border border-champagneDark/25 px-2.5 py-1 rounded-full">
+              ${opt.points} pts
+            </span>
+          `;
+          accordionBody.appendChild(row);
+        });
+
+        // Reset accordion state
+        accordionBody.classList.add('hidden');
+        accordionChevron.classList.remove('rotate-180');
+        btnToggleAccordion.setAttribute('aria-expanded', 'false');
+
+        switchView(viewResult);
+        animateScoreCountUp(total);
+      }
+
+      function buildWhatsAppMessage() {
+        const total = calculateTotal();
+        const phototype = getPhototype(total);
+
+        const lines = [
+          '✨ *TEST DE FOTOTIPO - DEPILACIÓN LÁSER* ✨',
+          '',
+          `👤 *Clienta:* ${state.clientName}`,
+          `📊 *Puntuación Total:* ${total} / 88 pts`,
+          `🏷️ *Fototipo estimado:* ${phototype.label}`,
+          '',
+          '*Detalle de respuestas:*',
+        ];
+
+        QUESTIONS.forEach((q, idx) => {
+          const opt = q.options[state.answers[idx]];
+          lines.push(`${idx + 1}. ${q.shortLabel}: ${opt.label} (${opt.points} pts)`);
+        });
+
+        return lines.join('\n');
+      }
+
+      function sendWhatsApp() {
+        const message = buildWhatsAppMessage();
+        const encoded = encodeURIComponent(message);
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
+
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      function copySummary() {
+        const message = buildWhatsAppMessage();
+        const textarea = document.createElement('textarea');
+        textarea.value = message;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        textarea.setSelectionRange(0, 99999);
+
+        try {
+          document.execCommand('copy');
+          showToast('Resumen copiado');
+        } catch (err) {
+          showToast('No se pudo copiar el texto');
+        } finally {
+          document.body.removeChild(textarea);
+        }
+      }
+
+      function restartTest() {
+        clearTimeout(state.autoAdvanceTimer);
+        state.currentStep = 0;
+        state.answers = new Array(QUESTIONS.length).fill(null);
+        state.clientName = '';
+        inputClientName.value = '';
+        nameError.classList.add('hidden');
+        switchView(viewWelcome);
+      }
+
+      // =========================================================
+      // 8. EVENT LISTENERS
+      // =========================================================
+      btnStart.addEventListener('click', () => {
+        const val = inputClientName.value.trim();
+        if (!val) {
+          nameError.classList.remove('hidden');
+          nameInputWrapper.classList.remove('animate-shake');
+          void nameInputWrapper.offsetWidth;
+          nameInputWrapper.classList.add('animate-shake');
+          inputClientName.focus();
+          return;
+        }
+        state.clientName = val;
+        nameError.classList.add('hidden');
+        state.currentStep = 0;
+        switchView(viewQuestions);
+        renderQuestion();
+      });
+
+      inputClientName.addEventListener('input', () => {
+        if (inputClientName.value.trim()) {
+          nameError.classList.add('hidden');
+        }
+      });
+
+      inputClientName.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          btnStart.click();
+        }
+      });
+
+      btnBack.addEventListener('click', goBack);
+      btnPrevFooter.addEventListener('click', goBack);
+      btnNextFooter.addEventListener('click', goNext);
+
+      btnToggleAccordion.addEventListener('click', () => {
+        const isHidden = accordionBody.classList.toggle('hidden');
+        accordionChevron.classList.toggle('rotate-180', !isHidden);
+        btnToggleAccordion.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      btnWhatsapp.addEventListener('click', sendWhatsApp);
+      btnCopy.addEventListener('click', copySummary);
+      btnRestart.addEventListener('click', restartTest);
+    })();
+  </script>
+</body>
+</html>
